@@ -1,0 +1,21 @@
+{
+ "format": 1,
+ "sounds": [
+  {
+   "doc": "story:a1-new-cat",
+   "voice": 3,
+   "file": "story_a1-new-cat_3-dd6ad8c8.snd",
+   "bytes": 651296,
+   "sha256": "dd6ad8c83627260e6a26162c12417a107819d99614c363f01cc331ec743110db",
+   "seconds": 153
+  },
+  {
+   "doc": "ed:time-machine:L1",
+   "voice": 3,
+   "file": "ed_time-machine_L1_3-444cc3fa.snd",
+   "bytes": 6993180,
+   "sha256": "444cc3faf3cb13e2c6935ace1288977f3d92e026e73d1ae5f5feb3b7dee51ff1",
+   "seconds": 1648
+  }
+ ]
+}
