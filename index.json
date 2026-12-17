@@ -2,22 +2,6 @@
  "format": 1,
  "sounds": [
   {
-   "doc": "ed:time-machine:L2",
-   "voice": 3,
-   "file": "ed_time-machine_L2_3-20832b57.snd",
-   "bytes": 14509767,
-   "sha256": "20832b57e0114d0ec4b323cc4e05928bc7cf96c8cb521adaee0de3da93839342",
-   "seconds": 3411
-  },
-  {
-   "doc": "ed:time-machine:L3",
-   "voice": 3,
-   "file": "ed_time-machine_L3_3-bfe783a3.snd",
-   "bytes": 19759749,
-   "sha256": "bfe783a36b882413f2d8b711d5bdb88e53314db4aa6930b4d0604eb7780f08cf",
-   "seconds": 4648
-  },
-  {
    "doc": "story:a1-new-cat",
    "voice": 3,
    "file": "story_a1-new-cat_3-a7b8372d.snd",
@@ -32,6 +16,22 @@
    "bytes": 7048447,
    "sha256": "c3f7b5acdf6f645026e5b162ae5cf40f15c45649c2fb2d7b067a799cf354d4e5",
    "seconds": 1648
+  },
+  {
+   "doc": "ed:time-machine:L2",
+   "voice": 3,
+   "file": "ed_time-machine_L2_3-2f2e8d40.snd",
+   "bytes": 14557503,
+   "sha256": "2f2e8d40740b85b19483ca45fb995a7709ff1edaa97812ff1347bb10d8d4346c",
+   "seconds": 3411
+  },
+  {
+   "doc": "ed:time-machine:L3",
+   "voice": 3,
+   "file": "ed_time-machine_L3_3-d367e511.snd",
+   "bytes": 19824227,
+   "sha256": "d367e5112896988de59f6d55e7991599c8bed1780e9a1c8adc28d5201daa0af6",
+   "seconds": 4648
   }
  ]
 }
