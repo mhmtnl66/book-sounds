@@ -24,6 +24,14 @@
    "bytes": 14509767,
    "sha256": "20832b57e0114d0ec4b323cc4e05928bc7cf96c8cb521adaee0de3da93839342",
    "seconds": 3411
+  },
+  {
+   "doc": "ed:time-machine:L3",
+   "voice": 3,
+   "file": "ed_time-machine_L3_3-bfe783a3.snd",
+   "bytes": 19759749,
+   "sha256": "bfe783a36b882413f2d8b711d5bdb88e53314db4aa6930b4d0604eb7780f08cf",
+   "seconds": 4648
   }
  ]
 }
