@@ -4,34 +4,34 @@
   {
    "doc": "story:a1-new-cat",
    "voice": 3,
-   "file": "story_a1-new-cat_3-a7b8372d.snd",
-   "bytes": 656257,
-   "sha256": "a7b8372d41e570e843cf995613fdbb4a94953640aa8e6fcae974008d746fd9a0",
-   "seconds": 153
+   "file": "story_a1-new-cat_3-2c998480.snd",
+   "bytes": 658647,
+   "sha256": "2c998480f5fae37fc5534eabcf6e0a5eafa12bfb56ce602bfd106da1c4778857",
+   "seconds": 154
   },
   {
    "doc": "ed:time-machine:L3",
    "voice": 3,
-   "file": "ed_time-machine_L3_3-9397cf60.snd",
-   "bytes": 25578721,
-   "sha256": "9397cf60c4cca788d77976191c1dc73dd5e90def07a5ae71f83bfe4dd0316a38",
-   "seconds": 4648
+   "file": "ed_time-machine_L3_3-4a969a04.snd",
+   "bytes": 25898497,
+   "sha256": "4a969a04f48256bda23d5d362b2b3783abe334717e8c2e1ad075287876f3ff3a",
+   "seconds": 4721
   },
   {
    "doc": "ed:time-machine:L2",
    "voice": 3,
-   "file": "ed_time-machine_L2_3-f3c9e00c.snd",
-   "bytes": 18446048,
-   "sha256": "f3c9e00c0405a7bb8cd98721bb61f5668d4c279106a1a2f28535f55dd5626d2a",
-   "seconds": 3411
+   "file": "ed_time-machine_L2_3-9686f2cb.snd",
+   "bytes": 18690670,
+   "sha256": "9686f2cbbeeac898a8f44035250ade94eb104d3e2a48a66c416bfdf5574d101d",
+   "seconds": 3465
   },
   {
    "doc": "ed:time-machine:L1",
    "voice": 3,
-   "file": "ed_time-machine_L1_3-cf30a035.snd",
-   "bytes": 9066131,
-   "sha256": "cf30a0357cecc14e2a23dd6f098a5df91c92be554e1f35b903ff45ce6b18c97a",
-   "seconds": 1648
+   "file": "ed_time-machine_L1_3-ed49d014.snd",
+   "bytes": 9192397,
+   "sha256": "ed49d01490748eda0a14b741511a3b9aedc899054cb574b7f16f35cb1916c6c2",
+   "seconds": 1676
   }
  ]
 }
