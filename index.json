@@ -32,6 +32,30 @@
    "bytes": 9192397,
    "sha256": "ed49d01490748eda0a14b741511a3b9aedc899054cb574b7f16f35cb1916c6c2",
    "seconds": 1676
+  },
+  {
+   "doc": "ed:alice:L1",
+   "voice": 3,
+   "file": "ed_alice_L1_3-cb067c40.snd",
+   "bytes": 10401989,
+   "sha256": "cb067c409f3cd29cfa191eedbb818a16a70e9f33d347456f54b0fcfbd84a27bb",
+   "seconds": 1911
+  },
+  {
+   "doc": "ed:alice:L2",
+   "voice": 3,
+   "file": "ed_alice_L2_3-b6fac862.snd",
+   "bytes": 23088511,
+   "sha256": "b6fac862167dfcdbabdc51f39bda91709ef39acfb677327bf5358f395fa7f2cb",
+   "seconds": 4390
+  },
+  {
+   "doc": "ed:alice:L3",
+   "voice": 3,
+   "file": "ed_alice_L3_3-03b959d8.snd",
+   "bytes": 26368115,
+   "sha256": "03b959d81ab2fd17ef91e57b5443afbf7029c61da5703a223703f576d432ae75",
+   "seconds": 4913
   }
  ]
 }
